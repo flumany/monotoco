@@ -1,0 +1,35 @@
+{
+  "name": "Monotoco - モノトコ - 所持品管理アプリ",
+  "short_name": "Monotoco",
+  "description": "Monotoco - モノトコ - 所持品の保管場所を記録・管理し、効率的な整理整頓をサポートするアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/AppIcon_monotoco_round.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/AppIcon_monotoco_square.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/AppIcon_monotoco_sround.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "ja",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

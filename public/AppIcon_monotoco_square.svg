@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="-10 -10 155.46667 155.46667"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="AppIcon_monotoco.svg"
+   inkscape:export-filename="ic_launcher_foreground_xxxhdpi432.png"
+   inkscape:export-xdpi="81.000008"
+   inkscape:export-ydpi="81.000008"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:lockguides="true"
+     inkscape:zoom="1"
+     inkscape:cx="387"
+     inkscape:cy="361.5"
+     inkscape:window-width="2560"
+     inkscape:window-height="1494"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     inkscape:export-bgcolor="#ffffff00"
+     showgrid="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <!-- 白い背景 -->
+    <rect
+       style="fill:#ffffff;stroke-width:1.65994;-inkscape-stroke:none"
+       id="background-rect"
+       width="135.46666"
+       height="135.46666"
+       x="0"
+       y="0" />
+    <circle
+       style="fill:#dfea1c;fill-opacity:1;stroke:none;stroke-width:1.65994;stroke-dasharray:none;stroke-opacity:1;font-variation-settings:normal;opacity:1;vector-effect:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+       id="path2"
+       cx="60.535419"
+       cy="79.606689"
+       r="10" />
+    <path
+       id="path1"
+       style="fill:none;stroke:#000000;stroke-width:2.5;stroke-dasharray:none"
+       d="m 84.931253,79.606686 c 0,9.498147 -7.699769,17.197916 -17.197916,17.197916 -9.498147,0 -17.197916,-7.699769 -17.197916,-17.197916 0,-9.498147 7.699769,-17.197916 17.197916,-17.197916 9.498147,0 17.197916,7.699769 17.197916,17.197916 z M 24.077085,68.758769 67.733335,25.10252 111.38958,68.758769 V 110.88191 H 88.503125 L 73.421875,95.800665"
+       sodipodi:nodetypes="ssssscccccc" />
+  </g>
+</svg>

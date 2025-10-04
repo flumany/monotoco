@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include localStorage data for the app -->
+    <include domain="sharedpref" path="."/>
+    
+    <!-- Include app files first -->
+    <include domain="file" path="."/>
+    
+    <!-- Then exclude temporary files and cache -->
+    <exclude domain="file" path="cache/"/>
+    <exclude domain="file" path="tmp/"/>
+</full-backup-content>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- House outline -->
+  <path d="M20,100 L100,20 L180,100 L180,180 L20,180 Z" fill="none" stroke="#000" stroke-width="8"/>
+  
+  <!-- Magnifying glass -->
+  <circle cx="100" cy="100" r="40" fill="none" stroke="#000" stroke-width="8"/>
+  <circle cx="100" cy="100" r="25" fill="#e3fa00"/>
+  
+  <!-- Magnifying glass handle -->
+  <path d="M130,130 L160,160" stroke="#000" stroke-width="8" stroke-linecap="round"/>
+</svg>

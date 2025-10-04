@@ -1,0 +1,38 @@
+{
+  "appId": "com.monotoco.app",
+  "appName": "Monotoco",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "minWebViewVersion": 60,
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "App": {
+      "hardwareBackButton": true
+    },
+    "Camera": {
+      "permissions": [
+        "camera",
+        "photos"
+      ]
+    },
+    "Filesystem": {
+      "permissions": [
+        "publicStorage"
+      ]
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#2563eb",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "default",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
